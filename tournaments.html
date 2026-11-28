@@ -27,29 +27,50 @@
 
     <div class="card">
       <h3>Quebec City – Coupe Challenge</h3>
-      <p><strong>May 2027</strong> (approximately the weekend of the 16th – dates not yet 100% confirmed)</p>
-      <p>Registration details and login access will be posted here closer to the event.</p>
+      <p><strong>May 2027</strong> (approximately the weekend of the 16th - dates not yet 100% confirmed)</p>
+      <p>Primary tournament. Registration access is controlled by login credentials issued to currently rostered and waitlisted players.</p>
     </div>
 
     <div class="card">
       <h3>Jay Peak</h3>
-      <p><strong>Mid-to-late July</strong> (dates not yet released by the tournament)</p>
-      <p>Registration details and login access will be posted here closer to the event.</p>
+      <p><strong>Mid-to-late July</strong> (official dates not yet released)</p>
+      <p>Primary tournament. Registration access is controlled by login credentials issued to currently rostered and waitlisted players.</p>
     </div>
 
     <div class="card">
-      <h3>Fiesta de Hockey</h3>
-      <p><strong>June</strong> – 3v3 style</p>
-      <p>Small annual fun event run by Team Puerto Rico. Not a primary focus. Roster(s) will be registered as usual.</p>
+      <h3>Fiesta de Hockey (Team Puerto Rico)</h3>
+      <p><strong>June</strong> - 3v3 style</p>
+      <p>Small annual fun ancillary event. Not a primary focus. Limited rosters may be registered.</p>
     </div>
 
     <div class="note">
-      Login is required for currently rostered and waitlisted players to access registration forms. A $100 Zelle deposit is required to hold a roster spot for each tournament.
+      <strong>Registration Process:</strong> Separate form per tournament. Access is granted only to currently rostered players first, then waitlisted players one at a time via login credentials. $100 deposit required via Zelle to hold a roster spot.
+    </div>
+
+    <h3>Player Registration (Login Required)</h3>
+    <div class="login-box">
+      <p>This area is restricted to currently rostered and waitlisted players who have been issued credentials.</p>
+      <form onsubmit="return demoLogin(event)">
+        <label>Username</label>
+        <input type="text" required placeholder="Your assigned username">
+        <label>Password</label>
+        <input type="password" required placeholder="Your assigned password">
+        <button type="submit" class="btn">Login to Register</button>
+      </form>
+      <p style="font-size:0.85rem; margin-top:1rem; color:#666;">Demo only - real credentials and secure backend will be implemented for the live site.</p>
     </div>
   </div>
 
   <footer>
     <p>Stars & Stripes Hockey Club LLC</p>
   </footer>
+
+  <script>
+    function demoLogin(e) {
+      e.preventDefault();
+      alert("Login successful (demo). In the live site this will open the tournament-specific registration forms.");
+      return false;
+    }
+  </script>
 </body>
 </html>
